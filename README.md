@@ -1,6 +1,6 @@
 # LeaseDirector Demo
 
-LeaseDirector is a modern SaaS platform for **property management**, designed for landlords and property managers.  
+LeaseDirector is a modern SaaS platform for **property management software for small landloards**, designed for landlords and property managers.  
 This demo showcases core features such as:
 
 - Tenant management and profiles  
